@@ -1,0 +1,10 @@
+# Bloquear o lixo gerado automaticamente pelo Python
+__pycache__/
+*.pyc
+
+# Bloquear ficheiros temporários do sistema operativo
+.DS_Store
+Thumbs.db
+
+# Bloquear os relatórios pesados .csv que gerámos
+*.csv
